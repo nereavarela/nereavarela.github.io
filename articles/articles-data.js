@@ -27,11 +27,11 @@ window.ARTICLES = [
   {
     slug: "articulo2",
     number: 2,
-    title: "Your first article title",
+    title: "¿El marketing masivo en las redes sociales nos infoxica?",
     date: "2026-12-13",
     category: "Fashion",
     readingTime: 5,
-    excerpt: "A one-sentence summary of the article that invites people to read it.",
-    tags: ["luxury", "retail", "technology"]    
+    excerpt: "Un análisis del marketing en la era digital en un contexto que premia más la inmediatez que la calidad del contenido.",
+    tags: ["marketing", "retail", "technology"]    
   }
 ];
