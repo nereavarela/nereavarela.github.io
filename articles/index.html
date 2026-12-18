@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Articles — Nerea Varela Vila</title>
+  <meta name="description" content="Articles by Nerea Varela Vila on fashion, business and technology.">
+
+  <!-- Vista previa al compartir (LinkedIn, WhatsApp...) -->
+  <meta property="og:title" content="Articles — Nerea Varela Vila">
+  <meta property="og:description" content="Notes on fashion, business and technology.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nereavarelavila.com/articles/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/articles.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+</head>
+
+<body class="articles-body">
+
+  <!-- Siempre visible -->
+  <a class="portfolio-btn" href="/">← Back to portfolio</a>
+
+  <main class="articles-home">
+
+    <header class="articles-head">
+      <p class="label">Nerea Varela Vila</p>
+      <h1>Articles</h1>
+      <p class="intro">Notes on fashion, business and technology.</p>
+    </header>
+
+    <!-- 2. Buscador y 3. Todos los artículos -->
+    <section aria-labelledby="find-title">
+      <div class="section-bar">
+        <h2 id="find-title">Find an article</h2>
+      </div>
+
+      <div class="finder-row">
+        <label class="sr-only" for="search">Search articles</label>
+        <input id="search" type="search" placeholder="Search articles" autocomplete="off">
+        <button class="btn" id="toggle-all" type="button" aria-expanded="false" aria-controls="all-list">All articles</button>
+      </div>
+
+      <p class="results-status" id="results-status" aria-live="polite"></p>
+      <ol class="article-list" id="all-list" hidden></ol>
+    </section>
+    <!-- 1. Últimos artículos (los pinta js/articles.js) -->
+    <section aria-labelledby="latest-title">
+      <div class="section-bar">
+        <h2 id="latest-title">Latest articles</h2>
+      </div>
+      <div class="latest-grid" id="latest"></div>
+    </section>
+
+    
+
+    <noscript>
+      <p>Turn on JavaScript to see the list of articles.</p>
+    </noscript>
+
+  </main>
+
+  <script src="/articles/articles-data.js"></script>
+  <script src="/js/articles.js" defer></script>
+</body>
+</html>
